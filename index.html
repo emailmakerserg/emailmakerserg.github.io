@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Serg — Software Engineer · Portfolio</title>
+  <meta name="description" content="Selected open-source projects by Serg: 3D web tools, playable ads, zero-dependency Node.js services, and self-hosted software." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f172a'/%3E%3Cpath d='M9 11h14v3H13v4h10v3H9v-3h10v-4H9z' fill='%2338bdf8'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-badge">Open-Source Portfolio</div>
+      <h1>Serg</h1>
+      <p class="subtitle">Software Engineer · 3D Web, Node.js &amp; Self-Hosted Tools</p>
+      <p class="lead">
+        Building self-contained web applications, custom geometry &amp; PDF engines, playable ads,
+        and zero-dependency Node.js services designed for clarity, performance, and easy deployment.
+      </p>
+      <div class="hero-links">
+        <a class="btn btn-primary" href="https://github.com/emailmakerserg" target="_blank" rel="noopener">GitHub Profile ↗</a>
+        <a class="btn btn-ghost" href="mailto:emailmakerserg@gmail.com">emailmakerserg@gmail.com</a>
+      </div>
+      <div class="hero-stats" aria-label="Portfolio highlights">
+        <div class="stat"><strong>10</strong><span>Public projects</span></div>
+        <div class="stat"><strong>7</strong><span>Live browser demos</span></div>
+        <div class="stat"><strong>390+</strong><span>Automated tests</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="filters" aria-label="Filter projects by category">
+      <button class="filter-btn active" data-filter="all">All <span class="count" id="count-all">10</span></button>
+      <button class="filter-btn" data-filter="3d">3D &amp; Web <span class="count" id="count-3d">1</span></button>
+      <button class="filter-btn" data-filter="playable">Playable Ads <span class="count" id="count-playable">3</span></button>
+      <button class="filter-btn" data-filter="self-hosted">Self-Hosted <span class="count" id="count-self-hosted">4</span></button>
+      <button class="filter-btn" data-filter="tools">CLI &amp; Bots <span class="count" id="count-tools">2</span></button>
+    </nav>
+
+    <section class="grid" id="projects-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Serg · Built with plain HTML, CSS, and JavaScript</span>
+      <a href="https://github.com/emailmakerserg" target="_blank" rel="noopener">github.com/emailmakerserg</a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox">
+    <div class="lightbox-bar">
+      <span id="lightbox-title"></span>
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close preview">✕</button>
+    </div>
+    <img id="lightbox-img" alt="" />
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
